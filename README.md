@@ -46,7 +46,6 @@ Centralized client-server model with a **thread-per-client** design and a single
 <img width="831" height="922" alt="image" src="https://github.com/user-attachments/assets/179e95f4-f922-40fa-9c59-cd91010a70a2" />
 
 
-A full design report with detailed design rationale is also included: see [Design Report](report.pdf).
 
 ## How to Run
 
